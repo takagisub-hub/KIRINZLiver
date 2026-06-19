@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>📝KIRINZ公認ライバー（ミクチャ）📝</title>
+<style>
+    :root{
+      --bg:#f6f7fb;
+      --bg2:#fff6fb;
+      --surface:#ffffff;
+      --surface-soft:#fafbff;
+      --text:#172033;
+      --muted:#5b6477;
+      --line:#e7eaf3;
+      --primary:#6d4aff;
+      --primary-2:#ff5fa2;
+      --primary-3:#7b61ff;
+      --success:#0d9b6d;
+      --warning:#f59e0b;
+      --danger:#e34b6f;
+      --shadow:0 18px 50px rgba(27,39,94,0.10);
+      --radius-xl:28px;
+      --radius-lg:22px;
+      --radius-md:16px;
+      --radius-sm:12px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      color:var(--text);
+      font-family: "Inter", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size:16px;
+      line-height:1.75;
+      -webkit-text-size-adjust:100%;
+      text-size-adjust:100%;
+      background:
+        radial-gradient(circle at top left, rgba(109,74,255,.11), transparent 30%),
+        radial-gradient(circle at top right, rgba(255,95,162,.12), transparent 26%),
+        linear-gradient(180deg, #f8f9ff 0%, #fff7fb 40%, #f7f8fc 100%);
+    }
+
+    a{color:inherit}
+    img{max-width:100%}
+
+    .container{
+      width:min(1120px, calc(100% - 32px));
+      margin:0 auto;
+    }
+
+    .hero-wrap{
+      padding:28px 0 12px;
+    }
+
+    .hero{
+      position:relative;
+      overflow:hidden;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,.24), transparent 25%),
+        linear-gradient(135deg, #6d4aff 0%, #8f59ff 42%, #ff5fa2 100%);
+      color:#fff;
+      border-radius:34px;
+      box-shadow:0 24px 70px rgba(90,61,214,.26);
+      padding:40px 34px 28px;
+    }
+
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:auto -60px -70px auto;
+      width:240px;
+      height:240px;
+      border-radius:50%;
+      background:rgba(255,255,255,.12);
+      filter:blur(6px);
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      background:rgba(255,255,255,.16);
+      border:1px solid rgba(255,255,255,.22);
+      padding:8px 14px;
+      border-radius:999px;
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:.02em;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero h1{
+      margin:16px 0 12px;
+      font-size:clamp(32px, 4.3vw, 52px);
+      line-height:1.12;
+      letter-spacing:-.02em;
+    }
+
+    .hero p.lead{
+      margin:0;
+      max-width:760px;
+      font-size:16px;
+      color:rgba(255,255,255,.92);
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns: minmax(0,1.3fr) minmax(280px,.7fr);
+      gap:20px;
+      align-items:end;
+      margin-top:24px;
+    }
+
+    .quick-facts{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:12px;
+    }
+
+    .fact{
+      background:rgba(255,255,255,.14);
+      border:1px solid rgba(255,255,255,.20);
+      border-radius:20px;
+      padding:14px 16px;
+      backdrop-filter: blur(10px);
+      min-height:96px;
+    }
+
+    .fact small{
+      display:block;
+      font-size:12px;
+      color:rgba(255,255,255,.78);
+      margin-bottom:8px;
+      font-weight:700;
+      letter-spacing:.03em;
+    }
+
+    .fact strong{
+      display:block;
+      font-size:22px;
+      line-height:1.25;
+    }
+
+    .fact span{
+      display:block;
+      margin-top:6px;
+      font-size:13px;
+      line-height:1.65;
+      color:rgba(255,255,255,.88);
+    }
+
+    .cta-panel{
+      background:rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.20);
+      border-radius:24px;
+      padding:18px;
+      backdrop-filter: blur(14px);
+    }
+
+    .cta-panel h2{
+      margin:0 0 6px;
+      font-size:20px;
+      line-height:1.35;
+    }
+
+    .cta-panel p{
+      margin:0 0 14px;
+      font-size:14px;
+      color:rgba(255,255,255,.88);
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      text-decoration:none;
+      border:none;
+      cursor:pointer;
+      font-weight:800;
+      border-radius:999px;
+      padding:14px 18px;
+      transition:.2s ease;
+    }
+
+    .btn-primary{
+      background:#fff;
+      color:#5c3cf0;
+      box-shadow:0 12px 28px rgba(0,0,0,.14);
+    }
+
+    .btn-primary:hover{transform:translateY(-1px)}
+    .btn-ghost{
+      color:#fff;
+      border:1px solid rgba(255,255,255,.25);
+      background:rgba(255,255,255,.08);
+    }
+
+    .nav-chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:18px 0 10px;
+    }
+
+    .nav-chips a{
+      text-decoration:none;
+      color:var(--text);
+      background:rgba(255,255,255,.86);
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:11px 16px;
+      font-size:14px;
+      font-weight:700;
+      box-shadow:0 8px 20px rgba(18,29,74,.05);
+    }
+
+    main{
+      padding:8px 0 48px;
+    }
+
+    .section{
+      margin-top:18px;
+      background:rgba(255,255,255,.80);
+      border:1px solid rgba(230,234,243,.95);
+      border-radius:30px;
+      box-shadow:var(--shadow);
+      backdrop-filter: blur(10px);
+      overflow:hidden;
+    }
+
+    .section-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-end;
+      gap:18px;
+      padding:28px 28px 0;
+    }
+
+    .section-kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      color:var(--primary);
+      font-weight:800;
+      font-size:13px;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+    }
+
+    .section h2{
+      margin:8px 0 0;
+      font-size:clamp(24px, 3vw, 34px);
+      line-height:1.2;
+      letter-spacing:-.02em;
+    }
+
+    .section-sub{
+      margin:8px 0 0;
+      color:var(--muted);
+      font-size:15px;
+      max-width:820px;
+    }
+
+    .section-body{
+      padding:24px 28px 30px;
+    }
+
+    .grid{
+      display:grid;
+      gap:16px;
+    }
+
+    .grid-2{grid-template-columns:repeat(2, minmax(0,1fr))}
+    .grid-3{grid-template-columns:repeat(3, minmax(0,1fr))}
+    .grid-4{grid-template-columns:repeat(4, minmax(0,1fr))}
+
+    .card{
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:20px;
+      box-shadow:0 8px 26px rgba(20,33,82,.05);
+    }
+
+    .card.soft{
+      background:linear-gradient(180deg, #ffffff 0%, #fafaff 100%);
+    }
+
+    .card.purple{
+      background:linear-gradient(180deg, rgba(109,74,255,.08), rgba(255,255,255,1));
+    }
+
+    .card.pink{
+      background:linear-gradient(180deg, rgba(255,95,162,.08), rgba(255,255,255,1));
+    }
+
+    .card h3{
+      margin:0 0 8px;
+      font-size:20px;
+      line-height:1.35;
+    }
+
+    .card h4{
+      margin:0 0 8px;
+      font-size:16px;
+      line-height:1.4;
+    }
+
+    .card p, .card li{
+      color:var(--text);
+      font-size:15px;
+    }
+
+    .card p:last-child{margin-bottom:0}
+
+    .label{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:.03em;
+      color:var(--primary);
+      background:rgba(109,74,255,.08);
+      border-radius:999px;
+      padding:7px 12px;
+      margin-bottom:14px;
+    }
+
+    .label.warn{
+      color:#8d5d00;
+      background:rgba(245,158,11,.13);
+    }
+
+    .label.red{
+      color:#b72d4a;
+      background:rgba(227,75,111,.12);
+    }
+
+    .steps{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:16px;
+    }
+
+    .step{
+      position:relative;
+      background:linear-gradient(180deg, #ffffff 0%, #f9fbff 100%);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:22px 18px 18px;
+      box-shadow:0 8px 22px rgba(20,33,82,.04);
+    }
+
+    .step-num{
+      width:42px;
+      height:42px;
+      display:inline-grid;
+      place-items:center;
+      border-radius:50%;
+      background:linear-gradient(135deg, var(--primary), var(--primary-2));
+      color:#fff;
+      font-weight:900;
+      margin-bottom:12px;
+      box-shadow:0 12px 24px rgba(109,74,255,.22);
+    }
+
+    ul.clean{
+      list-style:none;
+      padding:0;
+      margin:0;
+    }
+
+    ul.clean li{
+      position:relative;
+      padding-left:18px;
+      margin-bottom:10px;
+      color:var(--muted);
+    }
+
+    ul.clean li:last-child{margin-bottom:0}
+
+    ul.clean li::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:.76em;
+      width:8px;
+      height:8px;
+      border-radius:50%;
+      background:linear-gradient(135deg, var(--primary), var(--primary-2));
+    }
+
+    .callout{
+      border-radius:24px;
+      padding:20px;
+      background:linear-gradient(180deg, #fffdf8 0%, #fff6e9 100%);
+      border:1px solid rgba(245,158,11,.24);
+    }
+
+    .callout strong{
+      color:#8b5e00;
+    }
+
+    .timeline{
+      display:grid;
+      gap:14px;
+    }
+
+    .timeline-item{
+      display:grid;
+      grid-template-columns:70px 1fr;
+      gap:14px;
+      align-items:start;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:16px;
+    }
+
+    .timeline-item .time{
+      font-weight:900;
+      color:var(--primary);
+      font-size:22px;
+      line-height:1;
+      padding-top:4px;
+    }
+
+    .timeline-item h4{
+      margin:0 0 6px;
+      font-size:17px;
+    }
+
+    .notice{
+      border-left:4px solid var(--danger);
+      background:linear-gradient(180deg, #fff7f9 0%, #fff 100%);
+      border-radius:0 20px 20px 0;
+      padding:16px 18px;
+    }
+
+    .pill-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:12px;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:9px 13px;
+      border-radius:999px;
+      background:#fff;
+      border:1px solid var(--line);
+      font-size:13px;
+      font-weight:800;
+      color:var(--muted);
+    }
+
+    .link-card{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+      background:linear-gradient(180deg, #fff 0%, #faf9ff 100%);
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:18px;
+      transition:.2s ease;
+      min-height:96px;
+    }
+
+    .link-card:hover{
+      transform:translateY(-2px);
+      box-shadow:0 12px 28px rgba(20,33,82,.08);
+    }
+
+    .link-card strong{
+      display:block;
+      font-size:17px;
+      margin-bottom:4px;
+    }
+
+    .link-card span{
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .arrow{
+      flex:0 0 auto;
+      width:42px;
+      height:42px;
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:rgba(109,74,255,.08);
+      color:var(--primary);
+      font-size:20px;
+      font-weight:900;
+    }
+
+    .benefit-icon{
+      width:52px;
+      height:52px;
+      display:grid;
+      place-items:center;
+      border-radius:18px;
+      background:linear-gradient(135deg, rgba(109,74,255,.12), rgba(255,95,162,.14));
+      font-size:26px;
+      margin-bottom:14px;
+    }
+
+    .footer{
+      padding:24px 0 56px;
+      color:var(--muted);
+      font-size:14px;
+      text-align:center;
+    }
+
+    .sticky-cta{
+      position:sticky;
+      bottom:14px;
+      z-index:20;
+      margin-top:22px;
+    }
+
+    .sticky-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      background:rgba(23,32,51,.92);
+      color:#fff;
+      border-radius:22px;
+      padding:16px 18px;
+      box-shadow:0 18px 40px rgba(15,18,30,.22);
+      backdrop-filter: blur(10px);
+    }
+
+    .sticky-inner p{
+      margin:0;
+      font-size:14px;
+      color:rgba(255,255,255,.84);
+    }
+
+    .sticky-inner strong{
+      display:block;
+      font-size:16px;
+      color:#fff;
+      margin-bottom:2px;
+    }
+
+    .mini{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .muted{color:var(--muted)}
+    .danger{color:var(--danger)}
+    .success{color:var(--success)}
+    .strong{font-weight:800}
+
+    /* ===== 詳細カード（報酬制度）ベース ===== */
+    .detail-stack{display:grid;gap:18px;margin-top:18px}
+    .detail-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.98), rgba(247,248,255,.96));
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:20px;
+      box-shadow:0 14px 36px rgba(27,39,94,0.07);
+      scroll-margin-top:88px;
+    }
+    .detail-card.rank{background:linear-gradient(180deg, #ffffff 0%, #f7f4ff 100%)}
+    .detail-card.performance{background:linear-gradient(180deg, #ffffff 0%, #fff7fb 100%)}
+    .detail-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}
+    .detail-title{margin:0;font-size:1.25rem;line-height:1.35}
+    .detail-lead{margin:10px 0 0;color:var(--muted)}
+    .info-note{
+      margin-top:12px;padding:14px 15px;border-radius:16px;
+      background:rgba(109,74,255,.06);border:1px solid rgba(109,74,255,.10)
+    }
+    .info-note.warn{background:rgba(245,158,11,.10);border-color:rgba(245,158,11,.18)}
+    .mini-table{
+      width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;
+      margin:14px 0;border:1px solid var(--line);border-radius:16px;background:#fff;
+    }
+    .mini-table th,.mini-table td{
+      padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top;
+      text-align:left;font-size:.95rem;line-height:1.65
+    }
+    .mini-table tr:last-child td{border-bottom:none}
+    .mini-table th{background:#f7f8fc;color:var(--muted);font-weight:800}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .point-list{display:grid;gap:10px;margin:14px 0 0}
+    .point-item{
+      background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 15px
+    }
+    .point-item strong{display:block;margin-bottom:4px}
+    .link-inline{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--primary);text-decoration:none;margin-top:10px}
+    .split-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+    .example-box{
+      border:1px solid var(--line);background:#fff;border-radius:16px;padding:14px 15px
+    }
+    .example-box .big{font-size:1.15rem;font-weight:800;line-height:1.4}
+
+    /* =====================================================
+       RESPONSIVE（ここだけで全SP対応／重複・!important排除）
+       960px = タブレット / 640px = スマホ / 400px = 小型スマホ
+       ===================================================== */
+
+    /* ---- タブレット（〜960px）---- */
+    @media (max-width: 960px){
+      .hero-grid{ grid-template-columns:1fr; }
+      .grid-4{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+      .grid-3{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+      .steps{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+      .section-head{ display:block; }
+    }
+
+    /* ---- スマホ（〜640px）---- */
+    @media (max-width: 640px){
+      html, body{ overflow-x:hidden; }
+      body{ font-size:16px; line-height:1.85; }
+
+      .container{ width:calc(100% - 20px); }
+
+      /* HERO */
+      .hero-wrap{ padding:12px 0 6px; }
+      .hero{ padding:24px 18px 20px; border-radius:24px; }
+      .hero::after{ width:160px; height:160px; right:-40px; bottom:-46px; }
+      .eyebrow{ font-size:12px; padding:7px 11px; }
+      .hero h1{ font-size:29px; line-height:1.2; margin:14px 0 10px; }
+      .hero p.lead{ font-size:15px; line-height:1.8; }
+
+      /* 複数カラムのグリッドはすべて1カラムに */
+      .hero-grid,
+      .grid-2, .grid-3, .grid-4,
+      .steps,
+      .timeline-item,
+      .two-col, .split-grid{ grid-template-columns:1fr; }
+
+      .quick-facts{ grid-template-columns:1fr 1fr; gap:10px; }
+      .fact{ min-height:auto; padding:13px 14px; border-radius:18px; }
+      .fact strong{ font-size:20px; }
+      .fact span{ font-size:12px; }
+
+      .cta-panel{ order:-1; padding:16px; border-radius:20px; }
+
+      /* ナビチップ → 横スクロール */
+      .nav-chips{
+        flex-wrap:nowrap;
+        overflow-x:auto;
+        gap:8px;
+        padding:14px 0 8px;
+        -webkit-overflow-scrolling:touch;
+        scrollbar-width:none;
+      }
+      .nav-chips::-webkit-scrollbar{ display:none; }
+      .nav-chips a{
+        flex:0 0 auto;
+        white-space:nowrap;
+        font-size:13px;
+        padding:10px 14px;
+      }
+
+      /* セクション・カード */
+      .section{ margin-top:14px; border-radius:22px; }
+      .section-head{ padding:20px 16px 0; }
+      .section h2{ font-size:26px; line-height:1.25; }
+      .section-sub{ font-size:14px; line-height:1.7; }
+      .section-body{ padding:16px; }
+
+      .card, .step, .timeline-item, .link-card, .detail-card{
+        padding:16px;
+        border-radius:18px;
+      }
+      .card h3, .detail-title{ font-size:19px; line-height:1.4; }
+      .card p, .card li,
+      .step p, .timeline-item p, .notice p,
+      .link-card span, .point-item, .detail-lead{
+        font-size:14.5px;
+        line-height:1.8;
+      }
+      .label, .pill, .mini{ font-size:12px; }
+
+      .timeline-item{ gap:10px; }
+      .timeline-item .time{ font-size:18px; padding-top:0; }
+
+      .link-card{ min-height:auto; align-items:flex-start; }
+      .arrow{ width:36px; height:36px; font-size:18px; }
+
+      /* テーブルは横スクロールで保護 */
+      .mini-table{
+        display:block;
+        overflow-x:auto;
+        -webkit-overflow-scrolling:touch;
+        border-radius:14px;
+      }
+      .mini-table th,.mini-table td{ min-width:140px; font-size:14px; }
+
+      /* ボタンは全幅でタップしやすく */
+      .btn{ width:100%; min-height:52px; padding:14px 16px; font-size:15px; }
+
+      /* 固定フッターCTA */
+      main{ padding-bottom:120px; }
+      .sticky-cta{
+        position:fixed;
+        left:0;
+        right:0;
+        bottom:max(8px, env(safe-area-inset-bottom));
+        margin:0;
+        padding:0 8px;
+        z-index:50;
+      }
+      .sticky-inner{
+        display:block;
+        border-radius:18px;
+        padding:14px;
+      }
+      .sticky-inner strong{ font-size:15px; }
+      .sticky-inner p{ font-size:13px; line-height:1.7; }
+      .sticky-inner .btn{ margin-top:12px; }
+    }
+
+    /* ---- 小型スマホ（〜400px）---- */
+    @media (max-width: 400px){
+      body{ font-size:15.5px; }
+      .hero h1{ font-size:27px; }
+      .section h2{ font-size:24px; }
+      .card h3, .detail-title{ font-size:18px; }
+      .quick-facts{ grid-template-columns:1fr; }
+      .fact strong{ font-size:19px; }
+    }
+
+    /* ---- 印刷 ---- */
+    @media print{
+      body{ background:#fff; }
+      .hero, .section, .card, .step, .timeline-item, .sticky-inner{
+        box-shadow:none !important;
+      }
+      .sticky-cta{ position:static; }
+    }
+</style>
+</head>
+<body>
+<div class="hero-wrap">
+<div class="container">
+<header class="hero">
+<span class="eyebrow">📝 KIRINZ公認ライバー（ミクチャ）ご案内</span>
+<h1>KIRINZ公認ライバー<br/>（ミクチャ）の皆様へ</h1>
+<p class="lead">
+          KIRINZ公認ライバーの皆様向けに、システム登録・報酬・特典・注意事項です🌟
+          最初にやること、受け取り条件、活動上のポイントをご確認ください！
+        </p>
+<div class="hero-grid">
+<div class="quick-facts">
+<div class="fact">
+<small>まず最初に</small>
+<strong>システム登録</strong>
+<span>報酬受け取り準備を先に完了</span>
+</div>
+<div class="fact">
+<small>お支払い</small>
+<strong>翌々月末</strong>
+<span>配信月の2か月後に振込</span>
+</div>
+<div class="fact">
+<small>最低支払額</small>
+<strong>3,000円超</strong>
+<span>未達分は自動で翌月繰越</span>
+</div>
+<div class="fact">
+<small>活動条件</small>
+<strong>ノルマなし</strong>
+<span>ご自身のペースで配信可能</span>
+</div>
+</div>
+<div class="cta-panel">
+<h2>最優先でご対応ください</h2>
+<p>フォーム登録を済ませると、コンテスト終了翌日から報酬受け取りがスムーズになります。</p>
+<a class="btn btn-primary" href="https://kirinz-form.studio.site/kirinz/mc" rel="noopener noreferrer" target="_blank">フォームを開く ↗</a>
+<div style="height:10px"></div>
+<a class="btn btn-ghost" href="#payment">お振込ルールを見る</a>
+</div>
+</div>
+</header>
+<nav aria-label="ページ内ナビゲーション" class="nav-chips">
+<a href="#start">まず最初にやること</a>
+<a href="#tips">活動のヒント</a>
+<a href="#rewards">報酬制度・特典詳細</a>
+<a href="#payment">お振込について</a>
+<a href="#benefits">公認ライバー特典</a>
+<a href="#caution">注意事項</a>
+<a href="#minor">未成年者の配信制限</a>
+</nav>
+</div>
+</div>
+<main class="container">
+<section class="section" id="start">
+<div class="section-head">
+<div>
+<div class="section-kicker">Start</div>
+<h2>まず最初にやること</h2>
+<p class="section-sub">報酬や各種サポートをスムーズに受けるため、はじめにシステム登録をご対応ください。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="grid grid-2">
+<div class="card purple">
+<div class="label">最優先</div>
+<h3>システム登録のお願い</h3>
+<p>
+              別途システムへのご登録をお願いしております。以下のフォームより入力を済ませておくことで、
+              <span class="strong">コンテスト終了の翌日からすぐに報酬をお受け取りいただけます。</span>
+              また、公認ライバー専用のサポートLINEにもご登録が可能になります。
+            </p>
+<div class="pill-row">
+<span class="pill">報酬受取準備</span>
+<span class="pill">サポートLINE登録</span>
+<span class="pill">手続きの早期完了推奨</span>
+</div>
+<div style="height:18px"></div>
+<a class="btn btn-primary" href="https://kirinz-form.studio.site/kirinz/mc" rel="noopener noreferrer" target="_blank">登録フォームへ進む ↗</a>
+</div>
+<div class="card soft">
+<div class="label warn">ご案内</div>
+<h3>KIRINZ公認ライバー（ミクチャ）の皆様へ</h3>
+<p>この度はご活動いただきありがとうございます。特典（報酬）をお受け取りいただくため、登録情報の整備をお願いいたします。</p>
+<div class="callout">
+<strong>ポイント</strong><br/>
+              先に登録を済ませておくことで、報酬処理・サポート案内・今後の連絡導線が一気に整います。
+            </div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="tips">
+<div class="section-head">
+<div>
+<div class="section-kicker">Tips</div>
+<h2>公認ライバー活動のヒント</h2>
+<p class="section-sub">今後の活動をよりスムーズに進めるための、実務上のおすすめを整理しています。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="grid grid-2">
+<div class="card">
+<div class="benefit-icon">🪪</div>
+<h3>プロフィールに「KIRINZ公認ライバー」と記載</h3>
+<p>
+              プロフィールへの記載をおすすめします。ほかのライバーとの横のつながりが広がりやすくなり、
+              事務所全体を応援する<span class="strong">「箱推し」</span>のリスナー様にも見つけてもらいやすくなります。
+            </p>
+</div>
+<div class="card">
+<div class="benefit-icon">🎁</div>
+<h3>プレゼント転送サービスの準備</h3>
+<p>
+              特典やプレゼントをいつでも受け取れる状態に整えておくことで、
+              イベントやコンテストを<span class="strong">有利に進めやすくなります。</span>
+              システム登録とあわせてご準備いただくのがおすすめです。
+            </p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="rewards">
+<div class="section-head">
+<div>
+<div class="section-kicker">Reward</div>
+<h2>報酬制度・特典詳細</h2>
+<p class="section-sub">活動条件・報酬制度・特典・支払いルールを、スマホで迷わず読める順番に整理しています。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="grid grid-2">
+<div class="card soft">
+<div class="label">配信内容</div>
+<h3>【ミクチャKIRINZ公認ライバー】🌟</h3>
+<ul class="clean">
+<li><span class="strong">配信頻度・内容は自由</span>です。</li>
+<li>ノルマはございませんので、ご自身のペースで配信いただけます。</li>
+<li><span class="danger strong">性的表現や犯罪、その他ミクチャのルール違反となる配信はNG</span>です。</li>
+</ul>
+</div>
+<div class="card purple">
+<div class="label">報酬制度・特典詳細</div>
+<h3>2種類の報酬制度</h3>
+<p>KIRINZでは、ライバーの皆さまの配信での活躍に応じて、2種類の報酬制度を導入しています。</p>
+<div class="grid" style="margin-top:14px;">
+<a class="link-card" href="#reward-performance">
+<div>
+<strong>【成果型】報酬制度</strong>
+<span>成果に応じた支払いルールをこのページで確認する</span>
+</div>
+<div class="arrow">↓</div>
+</a>
+<a class="link-card" href="#reward-rank">
+<div>
+<strong>【ランク型】報酬制度</strong>
+<span>ランクに応じた支払いルールをこのページで確認する</span>
+</div>
+<div class="arrow">↓</div>
+</a>
+</div>
+</div>
+</div>
+
+<div class="detail-stack">
+<article class="detail-card performance" id="reward-performance">
+<div class="detail-top">
+<div>
+<div class="label">成果型</div>
+<h3 class="detail-title">成果型報酬制度</h3>
+<p class="detail-lead">リスナーさんからのギフティング（投げ銭）に応じて、報酬が発生する制度です。</p>
+</div>
+</div>
+<div class="pill-row">
+<span class="pill">有料コイン：25%</span>
+<span class="pill">無料コイン：5%</span>
+<span class="pill">月末集計・翌々月末支払い</span>
+</div>
+<table class="mini-table">
+<thead>
+<tr><th>コインの種類</th><th>報酬率</th></tr>
+</thead>
+<tbody>
+<tr><td>有料コイン（課金分）</td><td><strong>25％</strong></td></tr>
+<tr><td>無料コイン（ログインボーナス等）</td><td><strong>5％</strong></td></tr>
+</tbody>
+</table>
+<div class="split-grid">
+<div class="example-box">
+<div class="label">計算例</div>
+<p>合計 <strong>10,000pt</strong> のギフトを受け取った場合</p>
+<div class="big">すべて有料コイン → 2,500円</div>
+<p style="margin:8px 0 0;">10,000pt × 25% = 2,500円</p>
+</div>
+<div class="example-box">
+<div class="label">計算例</div>
+<p>同じく合計 <strong>10,000pt</strong> の場合</p>
+<div class="big">すべて無料コイン → 500円</div>
+<p style="margin:8px 0 0;">10,000pt × 5% = 500円</p>
+</div>
+</div>
+<div class="info-note">
+      有料コインでの応援が増えるほど、収益は大きくアップする仕組みです。報酬対象は<strong>配信中に獲得したコイン</strong>です。
+    </div>
+<div class="point-list">
+<div class="point-item"><strong>頑張った分だけしっかり還元</strong>ギフト数に応じて、努力がそのまま報酬に反映されます。</div>
+<div class="point-item"><strong>周囲の配信状況に左右されにくい</strong>他の人との比較で報酬が決まる制度ではないため、自分のペースで積み上げやすいです。</div>
+<div class="point-item"><strong>お休み期間があっても調整しやすい</strong>一定のランク維持条件がないため、ライフスタイルに合わせて活動できます。</div>
+<div class="point-item"><strong>イベント中のギフトも対象</strong>イベントの盛り上がりが、特典だけでなく報酬にもつながります。</div>
+</div>
+</article>
+<article class="detail-card rank" id="reward-rank">
+<div class="detail-top">
+<div>
+<div class="label">ランク型</div>
+<h3 class="detail-title">ランク型報酬制度</h3>
+<p class="detail-lead">継続配信や日々の盛り上がりを重ねることで、報酬が着実に上がっていく制度です。</p>
+</div>
+</div>
+<div class="pill-row">
+<span class="pill">視聴ジェム</span>
+<span class="pill">盛り上がりジェム</span>
+<span class="pill">1ジェム = 1円</span>
+<span class="pill">デイリー実績で見直し</span>
+</div>
+<div class="info-note">
+      ランク型報酬には「<strong>視聴ジェム</strong>」と「<strong>盛り上がりジェム</strong>」の2種類があります。<br/>
+      ※ 盛り上がりジェムの詳細は、ミクチャ公式より未公開です。
+    </div>
+<table class="mini-table">
+<thead>
+<tr><th>項目</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>🪙 視聴ジェム（時給報酬）</strong><br/>時給的な基本報酬</td>
+<td>リスナーの視聴時間に応じて、ランクごとに定められた時給を付与します。<br/>最大120分/日。</td>
+</tr>
+<tr>
+<td><strong>✨ 盛り上がりジェム（実績評価）</strong><br/>配信の成果に応じた報酬</td>
+<td>ギフト・コメント・ファン数などの指標に応じて追加ボーナスを支給します。<br/>時間制限はありません。</td>
+</tr>
+</tbody>
+</table>
+<div class="info-note warn">
+      多くのライバーは<strong>盛り上がりジェムで主な収入</strong>を得ています。長時間配信の際は特にこちらが重要です。<br/>
+      源泉徴収の兼ね合いで、アプリ上で確認できる数値と振込額に差が出ることがあります。
+    </div>
+<div class="point-list">
+<div class="point-item"><strong>安定した収入基盤を築きやすい</strong>毎日の積み上げで、ベース収入と成果ボーナスを両方狙えます。</div>
+<div class="point-item"><strong>長期的に活動したい方と相性が良い</strong>継続配信やファン獲得の努力が、実績として蓄積される仕組みです。</div>
+<div class="point-item"><strong>ランクが上がると時給単価もアップ</strong>昇格により、より効率的に収入を増やしやすくなります。</div>
+<div class="point-item"><strong>継続的に週4以上しっかり配信できる方におすすめ</strong>活動実績が見直されるため、継続運用の強さが報酬に反映されます。</div>
+</div>
+<a class="link-inline" href="https://mixch.tv/p/aa5h961v" rel="noopener noreferrer" target="_blank">ミクチャ公式の参考資料を見る ↗</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="payment">
+<div class="section-head">
+<div>
+<div class="section-kicker">Payment</div>
+<h2>お振込について</h2>
+<p class="section-sub">報酬の発生タイミングから最低支払額まで、誤解しやすいポイントを3つに整理しました。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="steps">
+<div class="step">
+<div class="step-num">1</div>
+<h3>報酬の発生タイミング</h3>
+<p>
+              現在「報酬対象外」のコンテストに参加されている方は、コンテスト期間中の報酬は発生いたしません。<br/>
+<span class="strong">コンテスト終了日の翌日</span>から報酬対象へ切り替わります。
+            </p>
+</div>
+<div class="step">
+<div class="step-num">2</div>
+<h3>お支払いスケジュール</h3>
+<p>
+              配信を実施した月の<span class="strong">翌々月末</span>にお振込となります。<br/>
+              例：<span class="strong">1月に配信した分 → 3月末のお支払い</span>
+</p>
+</div>
+<div class="step">
+<div class="step-num">3</div>
+<h3>お振込条件</h3>
+<p>
+              合計報酬額が<span class="danger strong">3,000円を超えた場合</span>にお振込が可能となります。
+            </p>
+<div class="notice">
+              3,000円に満たない場合は翌月へ自動繰り越し（最長6か月間）。翌月以降の報酬と合算して3,000円を超えたタイミングでお支払いいたします。
+            </div>
+</div>
+</div>
+<div class="grid grid-2" style="margin-top:18px;">
+<div class="card">
+<div class="label red">補足</div>
+<ul class="clean">
+<li>銀行振り込みでのお支払いです。</li>
+<li>源泉徴収後のお支払いとなります。</li>
+<li>一部、キャッシュバック対象外のイベントがございます。</li>
+<li>報酬発生時は明細をメールにて送付いたします。</li>
+<li><span class="strong">確定申告用の明細は大切に保管</span>してください。</li>
+</ul>
+</div>
+<div class="card pink">
+<div class="label">ひと目で分かる流れ</div>
+<div class="timeline">
+<div class="timeline-item">
+<div class="time">A</div>
+<div>
+<h4>コンテスト参加中</h4>
+<p class="muted">「報酬対象外」のコンテスト期間中は報酬発生なし。</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="time">B</div>
+<div>
+<h4>コンテスト終了翌日</h4>
+<p class="muted">ここから報酬対象へ切り替わります。</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="time">C</div>
+<div>
+<h4>配信月の翌々月末</h4>
+<p class="muted">最低支払額3,000円超でお振込実施。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="benefits">
+<div class="section-head">
+<div>
+<div class="section-kicker">Benefits</div>
+<h2>公認ライバー特典</h2>
+<p class="section-sub">KIRINZ公認ライバーとして受けられるサポートや機会を4つに整理しています。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="grid grid-2">
+<div class="card">
+<div class="benefit-icon">🏆</div>
+<h3>充実のマネジメントサポート</h3>
+<p>
+              ベストオーガナイザー賞受賞実績あり。<br/>
+<a href="https://mixch.tv/article/news/367#004" rel="noopener noreferrer" target="_blank">受賞実績を見る ↗</a>
+</p>
+<ul class="clean" style="margin-top:12px;">
+<li>24時間以内の確実な返信（営業時間内）</li>
+<li>各種相談対応</li>
+<li>イベント情報のご提供</li>
+</ul>
+</div>
+<div class="card">
+<div class="benefit-icon">🎉</div>
+<h3>KIRINZライバー限定イベント</h3>
+<ul class="clean">
+<li>ランウェイ、雑誌撮影、現場体験など多彩な配信イベントを毎月開催</li>
+<li>ミクチャの特典に加え、KIRINZ独自の特典を毎月ご用意</li>
+<li>通常の報酬基準に達しない場合でも特典を受け取れる機会があります</li>
+</ul>
+</div>
+<div class="card">
+<div class="benefit-icon">💝</div>
+<h3>安心のファンサービス</h3>
+<p>
+              リスナーからのお手紙・プレゼントの転送サービスをご利用いただけます。ご自宅の代わりに弊社の配送倉庫の住所をお伝えいただき、
+              内容確認後にお届けする仕組みです。
+            </p>
+<div class="pill-row">
+<span class="pill">個人情報漏洩対策</span>
+<span class="pill">危険物対策</span>
+<span class="pill">安全に受け取り</span>
+</div>
+</div>
+<div class="card">
+<div class="benefit-icon">🚀</div>
+<h3>キャリアアップのチャンス</h3>
+<ul class="clean">
+<li>配信以外の芸能案件や撮影機会のご提供</li>
+<li>雑誌・WEB広告モデルから映画・TV番組出演まで、活躍の機会拡張を支援</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="caution">
+<div class="section-head">
+<div>
+<div class="section-kicker">Caution</div>
+<h2>注意事項</h2>
+<p class="section-sub">契約・解約・専属ルール・スカウト対応について、誤解しやすい点を明確にしています。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="grid grid-2">
+<div class="card soft">
+<div class="label warn">契約・解約</div>
+<h3>ご契約・ご解約について</h3>
+<ul class="clean">
+<li>契約期間は<span class="strong">ご登録日より2年間</span>です。</li>
+<li>終了の1か月前までにお申し出がない場合は自動更新となります。</li>
+<li>お休み等によるペナルティはございません。</li>
+<li>解約をご希望の場合は、<span class="strong">必ず1か月前まで</span>に当社専用窓口までご連絡ください。</li>
+<li>解約のお申し出は、契約満了月の1か月前からご対応いたします。</li>
+<li>早期解約はシステム都合上ご対応できかねます。</li>
+</ul>
+</div>
+<div class="card pink">
+<div class="label red">専属ルール</div>
+<h3>他事務所・スカウト対応について</h3>
+<ul class="clean">
+<li>当社との<span class="strong">専属契約</span>となるため、他事務所との二重契約は原則禁止です。</li>
+<li>他事務所からのスカウトや契約提案、イベント参加の打診を受けた際は、<span class="strong">話を進める前に必ず当社へご報告</span>ください。</li>
+<li>事後報告や無断参加は規約違反となる場合があります。</li>
+<li>契約期間中に他プラットフォームでの配信を希望される場合も、事前に当社へご相談ください。</li>
+</ul>
+</div>
+</div>
+<div class="card" style="margin-top:16px;">
+<div class="label">事務所からのお約束</div>
+<h3>なぜ事前相談をお願いしているの？</h3>
+<p>
+            「夢に繋がるかも」と思うお誘いの中には、高額な費用請求や不利な条件での搾取など、悪質なケースもございます。
+            私たちは皆さんのチャンスを止めるためではなく、<span class="strong">悪質なトラブルから守り、本当にプラスになるお仕事かを一緒に見極める</span>ために専属ルールを設けています。
+            何かお声がけがあった際は、遠慮なくご相談ください。
+          </p>
+</div>
+</div>
+</section>
+<section class="section" id="minor">
+<div class="section-head">
+<div>
+<div class="section-kicker">Minor</div>
+<h2>未成年者の配信制限</h2>
+<p class="section-sub">法律で定められた労働禁止時間に基づく配信制限です。対象の方は必ずご確認ください。</p>
+</div>
+</div>
+<div class="section-body">
+<div class="grid grid-2">
+<div class="card">
+<div class="label red">重要</div>
+<h3>配信可能時間</h3>
+<div class="timeline">
+<div class="timeline-item">
+<div class="time">16</div>
+<div>
+<h4>16歳未満</h4>
+<p class="muted">20時〜翌朝5時は配信不可</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="time">18</div>
+<div>
+<h4>18歳未満</h4>
+<p class="muted">22時〜翌朝5時は配信不可</p>
+</div>
+</div>
+</div>
+</div>
+<div class="card soft">
+<div class="label warn">注意</div>
+<h3>報酬対象外となるケース</h3>
+<p>
+              制限時間内の配信、または配信中に制限時間を超えた場合、
+              <span class="danger strong">超過分の報酬は発生いたしません。</span>
+</p>
+<div class="callout" style="margin-top:16px;">
+<strong>対象の方へ</strong><br/>
+              配信時間は事前に確認し、終了時刻に余裕を持った運用をおすすめします。
+            </div>
+</div>
+</div>
+</div>
+</section>
+<div class="sticky-cta">
+<div class="sticky-inner">
+<div>
+<strong>登録がまだの方はこちら</strong>
+</div>
+<a class="btn btn-primary" href="https://kirinz-form.studio.site/kirinz/mc" rel="noopener noreferrer" target="_blank">情報登録へ ↗</a>
+</div>
+</div>
+<div class="footer">
+      皆様のご活動を、KIRINZが全力でサポートいたします。
+    </div>
+</main>
+</body>
+</html>
